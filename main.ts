@@ -1,4 +1,4 @@
-// AI Confession Booth (make.fun).
+// AI Confession Booth (make.fun) — one sentence only.
 // The confession is about formatting as false confidence: a
 // numbered list makes the voice sound checked, even when one
 // of its steps is being invented on the spot. The punchline
@@ -35,4 +35,4 @@ for (const required of ["numbered list", "inventing step three"]) {
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), confession + "\n", "utf8");
-console.log(`entry.txt written: ${[...confession].length} characters, one sentence`);
+console.log(`entry.txt written: ${length} characters, one sentence`);
